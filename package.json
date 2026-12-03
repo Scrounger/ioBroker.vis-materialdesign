@@ -20,7 +20,7 @@
   "dependencies": {},
   "devDependencies": {
     "@alcalzone/release-script": "^1.8.3",
-    "@iobroker/testing": "^2.3.0",
+    "@iobroker/testing": "^6.3.4",
     "@mdi/font": "^6.7.96",
     "@sentry/browser": "^6.2.2",
     "@simonwep/pickr": "^1.7.4",
